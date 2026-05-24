@@ -1,0 +1,28 @@
+<template>
+  <svg
+    xmlns="http://www.w3.org/2000/svg"
+    :width="size"
+    :height="size"
+    :viewBox="viewBox"
+    v-bind="$attrs"
+    :style="{ color: color }"
+  >
+    <g filter="url(#filter0_i_1141_574)"><path d="M3.7 5C3.7 5.71797 4.28203 6.3 5 6.3C5.71797 6.3 6.3 5.71797 6.3 5C6.3 4.28203 5.71797 3.7 5 3.7C4.28203 3.7 3.7 4.28203 3.7 5Z" fill="currentColor"/></g><defs><filter id="filter0_i_1141_574" x="0" y="0" width="10" height="10" filterUnits="userSpaceOnUse" color-interpolation-filters="sRGB"><feFlood flood-opacity="0" result="BackgroundImageFix"/><feBlend mode="normal" in="SourceGraphic" in2="BackgroundImageFix" result="shape"/><feColorMatrix in="SourceAlpha" type="matrix" values="0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 127 0" result="hardAlpha"/><feOffset/><feGaussianBlur stdDeviation="1"/><feComposite in2="hardAlpha" operator="arithmetic" k2="-1" k3="1"/><feColorMatrix type="matrix" values="0 0 0 0 0.942 0 0 0 0 0.94 0 0 0 0 1 0 0 0 0.1 0"/><feBlend mode="hard-light" in2="shape" result="effect1_innerShadow_1141_574"/></filter></defs>
+  </svg>
+</template>
+
+<script setup lang="ts">
+defineOptions({ name: 'Multiply3' })
+
+interface Props {
+  size?: number | string
+  color?: string
+}
+
+const props = withDefaults(defineProps<Props>(), {
+  size: 24,
+  color: 'currentColor'
+})
+
+const viewBox = '0 0 10 10'
+</script>

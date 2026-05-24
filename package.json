@@ -1,0 +1,50 @@
+{
+  "name": "cadt-icons",
+  "version": "1.0.1",
+  "description": "A Vue 3 icon library with both static and dynamic imports",
+  "type": "module",
+  "main": "./dist/index.cjs",
+  "module": "./dist/index.mjs",
+  "exports": {
+    ".": {
+      "import": "./dist/index.mjs",
+      "require": "./dist/index.cjs",
+      "types": "./dist/index.d.ts"
+    },
+    "./async": {
+      "import": "./dist/async.mjs",
+      "require": "./dist/async.cjs",
+      "types": "./dist/async.d.ts"
+    }
+  },
+  "types": "./dist/index.d.ts",
+  "files": [
+    "dist"
+  ],
+  "scripts": {
+    "generate": "tsx scripts/generate-icons.ts",
+    "build": "npm run generate && vite build",
+    "prepublishOnly": "npm run build"
+  },
+  "peerDependencies": {
+    "vue": "^3.2.0"
+  },
+  "devDependencies": {
+    "@types/node": "^24.12.4",
+    "@vitejs/plugin-vue": "^6.0.7",
+    "svgo": "^4.0.1",
+    "tsx": "^4.6.0",
+    "typescript": "^6.0.3",
+    "vite": "^8.0.14",
+    "vue": "^3.3.0"
+  },
+  "keywords": [
+    "vue",
+    "icons",
+    "svg",
+    "cadt",
+    "icon-library"
+  ],
+  "author": "CandySweet-OraSkyC",
+  "license": "MIT"
+}
