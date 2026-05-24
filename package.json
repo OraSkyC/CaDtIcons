@@ -1,6 +1,6 @@
 {
   "name": "cadt-icons",
-  "version": "1.0.1",
+  "version": "1.0.3",
   "description": "A Vue 3 icon library with both static and dynamic imports",
   "type": "module",
   "main": "./dist/index.cjs",
@@ -32,10 +32,12 @@
   "devDependencies": {
     "@types/node": "^24.12.4",
     "@vitejs/plugin-vue": "^6.0.7",
+    "@vue/language-core": "^3.1.8",
     "svgo": "^4.0.1",
     "tsx": "^4.6.0",
     "typescript": "^6.0.3",
     "vite": "^8.0.14",
+    "vite-plugin-dts": "^5.0.1",
     "vue": "^3.3.0"
   },
   "keywords": [
