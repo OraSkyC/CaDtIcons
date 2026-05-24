@@ -103,7 +103,7 @@ const indexContent = exports.join('\n') + '\n'
 fs.writeFileSync(INDEX_FILE, indexContent)
 
 // ========== 2. 生成 useIcon.ts（动态导入映射）==========
-const useIconContent = `import { defineAsyncComponent, AsyncComponentLoader } from 'vue'
+const useIconContent = `import { defineAsyncComponent, AsyncComponentLoader, markRaw } from 'vue'
 
 const iconLoaders: Record<string, AsyncComponentLoader> = {
 ${Object.entries(iconNameMap).map(([kebab, comp]) => `  '${kebab}': () => import('./components/${comp}.vue')`).join(',\n')}
@@ -115,7 +115,7 @@ export const useIcon = (type: string) => {
     console.warn(\`[cadt-icons] Icon "\${type}" not found\`)
     return defineAsyncComponent(() => Promise.reject(new Error(\`Icon "\${type}" not found\`)))
   }
-  return defineAsyncComponent(loader)
+  return markRaw(defineAsyncComponent(loader))
 }
 `
 fs.writeFileSync(USE_ICON_FILE, useIconContent)
@@ -133,7 +133,7 @@ const cadtIconComponent = `<template>
 </template>
 
 <script setup lang="ts">
-import { ref, watch, onBeforeMount } from 'vue'
+import { shallowRef, watch, onBeforeMount } from 'vue'
 import { useIcon } from './useIcon'
 
 interface Props {
@@ -147,7 +147,7 @@ const props = withDefaults(defineProps<Props>(), {
   color: 'currentColor'
 })
 
-const iconComponent = ref<any>(null)
+const iconComponent = shallowRef<any>(null)
 
 const loadIcon = async () => {
   try {

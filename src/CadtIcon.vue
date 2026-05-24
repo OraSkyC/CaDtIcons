@@ -10,7 +10,7 @@
 </template>
 
 <script setup lang="ts">
-import { ref, watch, onBeforeMount } from 'vue'
+import { shallowRef, watch, onBeforeMount } from 'vue'
 import { useIcon } from './useIcon'
 
 interface Props {
@@ -24,7 +24,7 @@ const props = withDefaults(defineProps<Props>(), {
   color: 'currentColor'
 })
 
-const iconComponent = ref<any>(null)
+const iconComponent = shallowRef<any>(null)
 
 const loadIcon = async () => {
   try {

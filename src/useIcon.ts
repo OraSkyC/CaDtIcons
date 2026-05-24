@@ -1,4 +1,4 @@
-import { defineAsyncComponent, AsyncComponentLoader } from 'vue'
+import { defineAsyncComponent, AsyncComponentLoader, markRaw } from 'vue'
 
 const iconLoaders: Record<string, AsyncComponentLoader> = {
   'a': () => import('./components/A.vue'),
@@ -583,5 +583,5 @@ export const useIcon = (type: string) => {
     console.warn(`[cadt-icons] Icon "${type}" not found`)
     return defineAsyncComponent(() => Promise.reject(new Error(`Icon "${type}" not found`)))
   }
-  return defineAsyncComponent(loader)
+  return markRaw(defineAsyncComponent(loader))
 }
