@@ -1,6 +1,6 @@
 {
   "name": "cadt-icons",
-  "version": "1.0.3",
+  "version": "1.0.4",
   "description": "A Vue 3 icon library with both static and dynamic imports",
   "type": "module",
   "main": "./dist/index.cjs",

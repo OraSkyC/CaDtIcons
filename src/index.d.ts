@@ -314,12 +314,12 @@ export const Medkit: import('vue').DefineComponent<{ size?: number | string; col
 export const Megaphone: import('vue').DefineComponent<{ size?: number | string; color?: string }>
 export const Mention: import('vue').DefineComponent<{ size?: number | string; color?: string }>
 export const Menu: import('vue').DefineComponent<{ size?: number | string; color?: string }>
-export const Menu1: import('vue').DefineComponent<{ size?: number | string; color?: string }>
 export const Menu2: import('vue').DefineComponent<{ size?: number | string; color?: string }>
 export const Menu3: import('vue').DefineComponent<{ size?: number | string; color?: string }>
 export const Menu4: import('vue').DefineComponent<{ size?: number | string; color?: string }>
 export const Menu5: import('vue').DefineComponent<{ size?: number | string; color?: string }>
 export const Menu6: import('vue').DefineComponent<{ size?: number | string; color?: string }>
+export const Menu7: import('vue').DefineComponent<{ size?: number | string; color?: string }>
 export const MenuAdd: import('vue').DefineComponent<{ size?: number | string; color?: string }>
 export const MenuOpen: import('vue').DefineComponent<{ size?: number | string; color?: string }>
 export const Message: import('vue').DefineComponent<{ size?: number | string; color?: string }>
