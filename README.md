@@ -1,6 +1,9 @@
-# cadt-icons
+# CaDtIcons
 
 > 一个轻量、灵活的 Vue 3 图标库，支持按需引入、动态加载，完美适配现代前端项目。
+
+[![License](https://img.shields.io/badge/License-MIT-blue.svg)](https://license.coscl.org.cn/MIT)![Vue](https://img.shields.io/badge/Vue-3.x-brightgreen)[![GitHub](https://img.shields.io/badge/github-repo-blue?logo=github)](https://github.com/OraSkyC/CaDtIcons)[![Gitee](https://img.shields.io/badge/gitee-repo-red?logo=gitee)](https://gitee.com/candysweet-cdt/cadt-icons)
+
 
 ## 1 特性
 
@@ -751,10 +754,17 @@ useIcon(type: string): Component
 
 ## 6 开发调试
 
+代码仓库：
+
+- Gitee：https://gitee.com/candysweet-cdt/cadt-icons
+- Github：https://github.com/OraSkyC/CaDtIcons
+
 如果你想本地开发或贡献图标：
 
 ```bash
 git clone https://gitee.com/candysweet-cdt/cadt-icons.git
+# 或
+git clone https://github.com/OraSkyC/CaDtIcons.git
 cd cadt-icons
 npm install
 # 将 SVG 放入 icons/ 目录（英文命名）
