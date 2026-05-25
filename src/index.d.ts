@@ -148,7 +148,6 @@ export const Document: import('vue').DefineComponent<{ size?: number | string; c
 export const Dog: import('vue').DefineComponent<{ size?: number | string; color?: string }>
 export const Dollar: import('vue').DefineComponent<{ size?: number | string; color?: string }>
 export const Dollar2: import('vue').DefineComponent<{ size?: number | string; color?: string }>
-export const DollarAlt: import('vue').DefineComponent<{ size?: number | string; color?: string }>
 export const DoubleExclamation: import('vue').DefineComponent<{ size?: number | string; color?: string }>
 export const Download: import('vue').DefineComponent<{ size?: number | string; color?: string }>
 export const E: import('vue').DefineComponent<{ size?: number | string; color?: string }>
@@ -372,6 +371,7 @@ export const Pencil: import('vue').DefineComponent<{ size?: number | string; col
 export const Pentagon: import('vue').DefineComponent<{ size?: number | string; color?: string }>
 export const Percent: import('vue').DefineComponent<{ size?: number | string; color?: string }>
 export const Phone: import('vue').DefineComponent<{ size?: number | string; color?: string }>
+export const Pi: import('vue').DefineComponent<{ size?: number | string; color?: string }>
 export const Pickaxe: import('vue').DefineComponent<{ size?: number | string; color?: string }>
 export const Pig: import('vue').DefineComponent<{ size?: number | string; color?: string }>
 export const Pill: import('vue').DefineComponent<{ size?: number | string; color?: string }>

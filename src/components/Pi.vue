@@ -12,7 +12,7 @@
 </template>
 
 <script setup lang="ts">
-defineOptions({ name: 'DollarAlt' })
+defineOptions({ name: 'Pi' })
 
 interface Props {
   size?: number | string
