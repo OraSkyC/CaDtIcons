@@ -12,7 +12,7 @@
 </template>
 
 <script setup lang="ts">
-defineOptions({ name: 'CursorNwseResize' })
+defineOptions({ name: 'CursorDiagonalResize2' })
 
 interface Props {
   size?: number | string
